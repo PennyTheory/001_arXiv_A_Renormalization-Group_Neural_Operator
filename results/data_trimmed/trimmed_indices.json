@@ -1,0 +1,43 @@
+{
+  "turb256_trim.npy": {
+    "source_file": "turb256.npy",
+    "source_shape": [
+      5,
+      700,
+      256,
+      256
+    ],
+    "trimmed_shape": [
+      5,
+      2,
+      256,
+      256
+    ],
+    "frame_indices": [
+      0,
+      480
+    ]
+  },
+  "turb3d_trim.npy": {
+    "source_file": "turb3d_hermitian.npy",
+    "source_shape": [
+      2,
+      260,
+      3,
+      48,
+      48,
+      48
+    ],
+    "trimmed_shape": [
+      2,
+      1,
+      3,
+      48,
+      48,
+      48
+    ],
+    "frame_indices": [
+      20
+    ]
+  }
+}

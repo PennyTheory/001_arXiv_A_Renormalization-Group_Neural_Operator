@@ -1,0 +1,62 @@
+{
+  "turb3d_hermitian.npy": {
+    "shape": [
+      2,
+      260,
+      3,
+      48,
+      48,
+      48
+    ],
+    "dtype": "float32",
+    "all_finite": true,
+    "divergence_relative_values": [
+      7.397930093788138e-08,
+      7.870738892633892e-08,
+      7.512795032400569e-08,
+      8.074300666659008e-08,
+      7.183764017044452e-08,
+      7.493426805433116e-08
+    ],
+    "divergence_relative_max": 8.074300666659008e-08,
+    "fit_band": [
+      3,
+      15
+    ],
+    "trajectory_slopes": [
+      -1.6857504245733343,
+      -1.6575932573677818
+    ],
+    "spectrum_definition": "full three-component kinetic energy"
+  },
+  "turb3d_128_hermitian.npy": {
+    "shape": [
+      2,
+      150,
+      3,
+      128,
+      128,
+      128
+    ],
+    "dtype": "float32",
+    "all_finite": true,
+    "divergence_relative_values": [
+      1.073841651563354e-07,
+      1.0661209989955396e-07,
+      1.0646214253871477e-07,
+      1.0974250033357238e-07,
+      1.0723267996190667e-07,
+      1.054371620851768e-07
+    ],
+    "divergence_relative_max": 1.0974250033357238e-07,
+    "fit_band": [
+      4,
+      29
+    ],
+    "trajectory_slopes": [
+      -1.634483852783924,
+      -1.6272836903797605
+    ],
+    "spectrum_definition": "full three-component kinetic energy"
+  }
+}

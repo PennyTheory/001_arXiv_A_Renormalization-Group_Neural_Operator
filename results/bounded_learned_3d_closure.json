@@ -1,0 +1,240 @@
+{
+  "protocol": {
+    "training_resolution": 48,
+    "training_trajectory": 0,
+    "validation_trajectory": 0,
+    "test_trajectory": 1,
+    "controller_transfer": "identical learned controller weights; resolution-specific frozen classical anchors",
+    "max_log_correction": 0.7,
+    "checkpoint": "results/checkpoints/bounded_learned_3d_closure.pt"
+  },
+  "training": {
+    "selected_epoch": 17,
+    "validation_log_rmse": 0.06800138391554356,
+    "elapsed_seconds": 165.53905534744263,
+    "train_starts": [
+      20,
+      70,
+      120
+    ],
+    "training_horizon": 24,
+    "epochs": 18,
+    "trainable_params": 968
+  },
+  "test_48": {
+    "classical_anchor": {
+      "n_rollouts": 5,
+      "nonfinite_count": 0,
+      "amplitude_ratio": 0.9873584866523742,
+      "spectral_log_rmse": 0.11859969645738602,
+      "rollout_slope": -1.7759454098047804,
+      "reference_slope": -1.657593380983428,
+      "numerator_clamp_activations": 0,
+      "denominator_clamp_activations": 0,
+      "n_internal_substeps": 5400,
+      "correction_range": [
+        1.0,
+        1.0
+      ],
+      "per_initial_condition": [
+        {
+          "finite": true,
+          "amplitude_ratio": 1.1547116041183472,
+          "spectral_log_rmse": 0.11864112317562103,
+          "slope": -1.7946750197506283
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.857002854347229,
+          "spectral_log_rmse": 0.10139448940753937,
+          "slope": -1.7740444993365923
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.9208090305328369,
+          "spectral_log_rmse": 0.14564649760723114,
+          "slope": -1.7835432341993587
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.8645866513252258,
+          "spectral_log_rmse": 0.1388268768787384,
+          "slope": -1.7822637405415946
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 1.1396822929382324,
+          "spectral_log_rmse": 0.08848949521780014,
+          "slope": -1.745200555195728
+        }
+      ]
+    },
+    "bounded_learned": {
+      "n_rollouts": 5,
+      "nonfinite_count": 0,
+      "amplitude_ratio": 0.9411695241928101,
+      "spectral_log_rmse": 0.07275410518050193,
+      "rollout_slope": -1.7629324227682126,
+      "reference_slope": -1.657593380983428,
+      "numerator_clamp_activations": 0,
+      "denominator_clamp_activations": 0,
+      "n_internal_substeps": 5400,
+      "correction_range": [
+        0.6319699287414551,
+        1.5599370002746582
+      ],
+      "per_initial_condition": [
+        {
+          "finite": true,
+          "amplitude_ratio": 1.076908826828003,
+          "spectral_log_rmse": 0.1228455901145935,
+          "slope": -1.7865435993092904
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.9391641020774841,
+          "spectral_log_rmse": 0.05454343557357788,
+          "slope": -1.749368025712673
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.8802706599235535,
+          "spectral_log_rmse": 0.07180751860141754,
+          "slope": -1.7857319806207412
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.7677528858184814,
+          "spectral_log_rmse": 0.0655534416437149,
+          "slope": -1.7554840633099005
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 1.0417511463165283,
+          "spectral_log_rmse": 0.049020539969205856,
+          "slope": -1.7375344448884584
+        }
+      ]
+    }
+  },
+  "test_128": {
+    "classical_anchor": {
+      "n_rollouts": 2,
+      "nonfinite_count": 0,
+      "amplitude_ratio": 0.8888634443283081,
+      "spectral_log_rmse": 0.27255629748106003,
+      "rollout_slope": -1.6050093352909134,
+      "reference_slope": -1.6272836719128165,
+      "numerator_clamp_activations": 0,
+      "denominator_clamp_activations": 0,
+      "n_internal_substeps": 7200,
+      "correction_range": [
+        1.0,
+        1.0
+      ],
+      "per_initial_condition": [
+        {
+          "finite": true,
+          "amplitude_ratio": 0.8918810486793518,
+          "spectral_log_rmse": 0.24446670711040497,
+          "slope": -1.6116935873923375
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.8858458399772644,
+          "spectral_log_rmse": 0.3006458878517151,
+          "slope": -1.5983250831894893
+        }
+      ]
+    },
+    "bounded_learned": {
+      "n_rollouts": 2,
+      "nonfinite_count": 0,
+      "amplitude_ratio": 1.0086272060871124,
+      "spectral_log_rmse": 0.247408889234066,
+      "rollout_slope": -1.733724074197941,
+      "reference_slope": -1.6272836719128165,
+      "numerator_clamp_activations": 0,
+      "denominator_clamp_activations": 0,
+      "n_internal_substeps": 7200,
+      "correction_range": [
+        0.6391545534133911,
+        1.542881727218628
+      ],
+      "per_initial_condition": [
+        {
+          "finite": true,
+          "amplitude_ratio": 0.9971980452537537,
+          "spectral_log_rmse": 0.24816633760929108,
+          "slope": -1.730366302905447
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 1.0200563669204712,
+          "spectral_log_rmse": 0.24665144085884094,
+          "slope": -1.7370818454904349
+        }
+      ]
+    }
+  },
+  "test_256": {
+    "classical_anchor": {
+      "n_rollouts": 2,
+      "nonfinite_count": 0,
+      "amplitude_ratio": 0.9174462556838989,
+      "spectral_log_rmse": 0.12422614978887148,
+      "rollout_slope": -1.545599074533623,
+      "reference_slope": -1.575264116448919,
+      "numerator_clamp_activations": 0,
+      "denominator_clamp_activations": 0,
+      "n_internal_substeps": 14400,
+      "correction_range": [
+        1.0,
+        1.0
+      ],
+      "per_initial_condition": [
+        {
+          "finite": true,
+          "amplitude_ratio": 0.9393360018730164,
+          "spectral_log_rmse": 0.11168630105906639,
+          "slope": -1.5493772464783133
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.8955565094947815,
+          "spectral_log_rmse": 0.13676599851867657,
+          "slope": -1.5418209025889327
+        }
+      ]
+    },
+    "bounded_learned": {
+      "n_rollouts": 2,
+      "nonfinite_count": 0,
+      "amplitude_ratio": 1.026063859462738,
+      "spectral_log_rmse": 0.11455444971287673,
+      "rollout_slope": -1.6809256731763562,
+      "reference_slope": -1.575264116448919,
+      "numerator_clamp_activations": 0,
+      "denominator_clamp_activations": 0,
+      "n_internal_substeps": 14400,
+      "correction_range": [
+        0.6417949795722961,
+        1.5367059707641602
+      ],
+      "per_initial_condition": [
+        {
+          "finite": true,
+          "amplitude_ratio": 1.085991382598877,
+          "spectral_log_rmse": 0.14331050096711218,
+          "slope": -1.680648878396455
+        },
+        {
+          "finite": true,
+          "amplitude_ratio": 0.9661363363265991,
+          "spectral_log_rmse": 0.08579839845864129,
+          "slope": -1.6812024679562572
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1426 @@
+{
+  "protocol": {
+    "train_resolution": 64,
+    "test_resolutions": [
+      64,
+      128,
+      256
+    ],
+    "train_pairs": 2400,
+    "temporal_split": {
+      "train": [
+        0,
+        480
+      ],
+      "validation": [
+        490,
+        560
+      ],
+      "test": [
+        570,
+        640
+      ],
+      "rollout_ic_begin": 650
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "rollout_initial_conditions": [
+      [
+        0,
+        650
+      ],
+      [
+        1,
+        660
+      ],
+      [
+        2,
+        670
+      ],
+      [
+        3,
+        680
+      ],
+      [
+        4,
+        690
+      ]
+    ],
+    "rollout_steps": 400,
+    "neuraloperator_version": "2.0.0",
+    "tfno_tucker_rank": 0.15,
+    "one_step_epochs": 40,
+    "pushforward_epochs": 20,
+    "pushforward_noise_std_normalized": 0.01
+  },
+  "models": {
+    "rgno": [
+      {
+        "seed": 0,
+        "params": 270785,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.12986452877521515,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 0.827996015548706,
+              "slope_mean": -3.3869238218561306,
+              "spectral_log_rmse_mean": 0.7681022882461548,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.71769779920578,
+                  "slope": -3.4405940324650657,
+                  "spectral_log_rmse": 0.7377852201461792
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0813333988189697,
+                  "slope": -3.3731766113354964,
+                  "spectral_log_rmse": 0.7298518419265747
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7226099371910095,
+                  "slope": -3.3817083794688556,
+                  "spectral_log_rmse": 0.8072504997253418
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9750327467918396,
+                  "slope": -3.318418579840393,
+                  "spectral_log_rmse": 0.8576251864433289
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.6433061957359314,
+                  "slope": -3.4207215061708434,
+                  "spectral_log_rmse": 0.7079986929893494
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.3308708667755127,
+              "unseen_high_k_relative_l2": 0.8158590793609619
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 0.8760202646255493,
+              "slope_mean": -2.560801214149833,
+              "spectral_log_rmse_mean": 0.8250075697898864,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7521007061004639,
+                  "slope": -2.597355646086363,
+                  "spectral_log_rmse": 0.8620287179946899
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1832730770111084,
+                  "slope": -2.522644334609199,
+                  "spectral_log_rmse": 0.7509725689888
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.682411253452301,
+                  "slope": -2.5062547968221964,
+                  "spectral_log_rmse": 0.8719026446342468
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0908223390579224,
+                  "slope": -2.587094676770343,
+                  "spectral_log_rmse": 0.7630496621131897
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.6714939475059509,
+                  "slope": -2.590656616461065,
+                  "spectral_log_rmse": 0.8770842552185059
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.5057516098022461,
+              "unseen_high_k_relative_l2": 1.0072938203811646
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 1,
+              "amplitude_ratio_mean": 0.8924584090709686,
+              "slope_mean": -2.145775617999514,
+              "spectral_log_rmse_mean": 0.7483224719762802,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.8916709423065186,
+                  "slope": -2.6410220599194707,
+                  "spectral_log_rmse": 0.5080249309539795
+                },
+                {
+                  "finite": false,
+                  "first_passage": 301
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.645209550857544,
+                  "slope": -1.9071339820851547,
+                  "spectral_log_rmse": 0.8459425568580627
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0910392999649048,
+                  "slope": -1.9608390649809768,
+                  "spectral_log_rmse": 0.8498005867004395
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9419138431549072,
+                  "slope": -2.074107365012454,
+                  "spectral_log_rmse": 0.7895218133926392
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 101.38949513435364
+      },
+      {
+        "seed": 1,
+        "params": 270785,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.13212594389915466,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 0.9329554080963135,
+              "slope_mean": -3.3241727510640637,
+              "spectral_log_rmse_mean": 0.8918994069099426,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.6766224503517151,
+                  "slope": -3.252889474275383,
+                  "spectral_log_rmse": 0.860534131526947
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.43548583984375,
+                  "slope": -3.3661600250578068,
+                  "spectral_log_rmse": 0.9280261397361755
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.625403881072998,
+                  "slope": -3.2959594961245284,
+                  "spectral_log_rmse": 0.8230007886886597
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.3213531970977783,
+                  "slope": -3.3185800861720556,
+                  "spectral_log_rmse": 0.99906325340271
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.6059116721153259,
+                  "slope": -3.387274673690546,
+                  "spectral_log_rmse": 0.848872721195221
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.3340902328491211,
+              "unseen_high_k_relative_l2": 0.8227667808532715
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.1000098943710328,
+              "slope_mean": -2.348730628101988,
+              "spectral_log_rmse_mean": 1.0183680176734924,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0141596794128418,
+                  "slope": -2.2609780521203398,
+                  "spectral_log_rmse": 1.056694507598877
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1855287551879883,
+                  "slope": -2.3762817909635894,
+                  "spectral_log_rmse": 1.057992935180664
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9006235599517822,
+                  "slope": -2.2725711095389056,
+                  "spectral_log_rmse": 1.0268974304199219
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1340681314468384,
+                  "slope": -2.4063364639451637,
+                  "spectral_log_rmse": 1.0124226808547974
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.265669345855713,
+                  "slope": -2.42748572394194,
+                  "spectral_log_rmse": 0.9378325343132019
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.508034884929657,
+              "unseen_high_k_relative_l2": 1.0115344524383545
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.1717610597610473,
+              "slope_mean": -2.0277505507297753,
+              "spectral_log_rmse_mean": 0.8033398509025573,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1832703351974487,
+                  "slope": -2.0491386694695564,
+                  "spectral_log_rmse": 0.7696205377578735
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1546013355255127,
+                  "slope": -2.2326834410593084,
+                  "spectral_log_rmse": 0.7242331504821777
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7360727787017822,
+                  "slope": -1.7851052330708055,
+                  "spectral_log_rmse": 0.8941871523857117
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.7606250047683716,
+                  "slope": -1.9345480934986878,
+                  "spectral_log_rmse": 0.885686993598938
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0242358446121216,
+                  "slope": -2.13727731655052,
+                  "spectral_log_rmse": 0.7429714202880859
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 99.9932119846344
+      },
+      {
+        "seed": 2,
+        "params": 270785,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.13038289546966553,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 0.8192384004592895,
+              "slope_mean": -3.3181879234688694,
+              "spectral_log_rmse_mean": 0.9155697464942932,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7166997194290161,
+                  "slope": -3.2822613156666494,
+                  "spectral_log_rmse": 0.9027026891708374
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0175567865371704,
+                  "slope": -3.35969138935056,
+                  "spectral_log_rmse": 0.8765665888786316
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.6069983839988708,
+                  "slope": -3.2794589511565495,
+                  "spectral_log_rmse": 1.028807520866394
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0722709894180298,
+                  "slope": -3.3129940752429823,
+                  "spectral_log_rmse": 0.9237488508224487
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.6826661229133606,
+                  "slope": -3.3565338859276075,
+                  "spectral_log_rmse": 0.8460230827331543
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.33245599269866943,
+              "unseen_high_k_relative_l2": 0.8193894624710083
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 5,
+              "amplitude_ratio_mean": null,
+              "slope_mean": null,
+              "spectral_log_rmse_mean": null,
+              "per_initial_condition": [
+                {
+                  "finite": false,
+                  "first_passage": 197
+                },
+                {
+                  "finite": false,
+                  "first_passage": 81
+                },
+                {
+                  "finite": false,
+                  "first_passage": 54
+                },
+                {
+                  "finite": false,
+                  "first_passage": 232
+                },
+                {
+                  "finite": false,
+                  "first_passage": 93
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.5072356462478638,
+              "unseen_high_k_relative_l2": 1.010238528251648
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 4,
+              "amplitude_ratio_mean": 0.9337432980537415,
+              "slope_mean": -1.6573890712390043,
+              "spectral_log_rmse_mean": 0.9335966110229492,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9337432980537415,
+                  "slope": -1.6573890712390043,
+                  "spectral_log_rmse": 0.9335966110229492
+                },
+                {
+                  "finite": false,
+                  "first_passage": 127
+                },
+                {
+                  "finite": false,
+                  "first_passage": 48
+                },
+                {
+                  "finite": false,
+                  "first_passage": 119
+                },
+                {
+                  "finite": false,
+                  "first_passage": 76
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 73.85229539871216
+      }
+    ],
+    "tfno": [
+      {
+        "seed": 0,
+        "params": 153813,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.16358931362628937,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 2,
+              "amplitude_ratio_mean": 1.8075939019521077,
+              "slope_mean": -7.070562602606134,
+              "spectral_log_rmse_mean": 1.8342955112457275,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.8228214979171753,
+                  "slope": -6.963748664837571,
+                  "spectral_log_rmse": 1.7565006017684937
+                },
+                {
+                  "finite": false,
+                  "first_passage": 227
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.6566030979156494,
+                  "slope": -7.625446351982282,
+                  "spectral_log_rmse": 2.3799705505371094
+                },
+                {
+                  "finite": false,
+                  "first_passage": 108
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.9433571100234985,
+                  "slope": -6.622492790998546,
+                  "spectral_log_rmse": 1.3664153814315796
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.7971099019050598,
+              "unseen_high_k_relative_l2": 1.9160257577896118
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.260477101802826,
+              "slope_mean": -3.3659117513796035,
+              "spectral_log_rmse_mean": 13.822512245178222,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.157041072845459,
+                  "slope": -2.8396528655686497,
+                  "spectral_log_rmse": 14.343212127685547
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.5825746059417725,
+                  "slope": -3.45309022864542,
+                  "spectral_log_rmse": 13.514188766479492
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.953625500202179,
+                  "slope": -3.410031481738741,
+                  "spectral_log_rmse": 13.837786674499512
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.5294874906539917,
+                  "slope": -3.517856511967395,
+                  "spectral_log_rmse": 13.784286499023438
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0796568393707275,
+                  "slope": -3.6089276689778127,
+                  "spectral_log_rmse": 13.633087158203125
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.8521627187728882,
+              "unseen_high_k_relative_l2": 1.6181167364120483
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.1400722146034241,
+              "slope_mean": -3.7082992461466633,
+              "spectral_log_rmse_mean": 14.167325973510742,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.089637041091919,
+                  "slope": -3.0210727230664136,
+                  "spectral_log_rmse": 14.731537818908691
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.402624249458313,
+                  "slope": -3.957273963993065,
+                  "spectral_log_rmse": 13.765647888183594
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.895717203617096,
+                  "slope": -3.8600470558354663,
+                  "spectral_log_rmse": 14.21731948852539
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.3152844905853271,
+                  "slope": -3.7192286091832796,
+                  "spectral_log_rmse": 14.144307136535645
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9970980882644653,
+                  "slope": -3.98387387865509,
+                  "spectral_log_rmse": 13.97781753540039
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 96.68209934234619
+      },
+      {
+        "seed": 1,
+        "params": 153813,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.16290609538555145,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 1,
+              "amplitude_ratio_mean": 1.6288826763629913,
+              "slope_mean": -6.956292716946858,
+              "spectral_log_rmse_mean": 1.5745235979557037,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 2.2627615928649902,
+                  "slope": -7.074014271672877,
+                  "spectral_log_rmse": 1.581160068511963
+                },
+                {
+                  "finite": false,
+                  "first_passage": 351
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2152600288391113,
+                  "slope": -6.871300378796185,
+                  "spectral_log_rmse": 1.5860525369644165
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.7967180013656616,
+                  "slope": -6.891461702045031,
+                  "spectral_log_rmse": 1.5341330766677856
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2407910823822021,
+                  "slope": -6.988394515273339,
+                  "spectral_log_rmse": 1.59674870967865
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.625503420829773,
+              "unseen_high_k_relative_l2": 1.5510170459747314
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.2889392256736756,
+              "slope_mean": -3.9977798934925723,
+              "spectral_log_rmse_mean": 12.229151916503906,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1843496561050415,
+                  "slope": -4.154375838850218,
+                  "spectral_log_rmse": 12.169454574584961
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.6173490285873413,
+                  "slope": -4.582372917664011,
+                  "spectral_log_rmse": 11.775955200195312
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9754578471183777,
+                  "slope": -4.130169808117884,
+                  "spectral_log_rmse": 12.168009757995605
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.563823938369751,
+                  "slope": -3.695900503232666,
+                  "spectral_log_rmse": 12.548654556274414
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1037156581878662,
+                  "slope": -3.4260803995980824,
+                  "spectral_log_rmse": 12.483685493469238
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.7046871185302734,
+              "unseen_high_k_relative_l2": 1.3787949085235596
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.1658374071121216,
+              "slope_mean": -4.419086895916378,
+              "spectral_log_rmse_mean": 12.646970748901367,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1151251792907715,
+                  "slope": -4.638499669956267,
+                  "spectral_log_rmse": 12.490094184875488
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.4333784580230713,
+                  "slope": -4.886366989024994,
+                  "spectral_log_rmse": 11.985150337219238
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9162909984588623,
+                  "slope": -4.536394074974449,
+                  "spectral_log_rmse": 12.674112319946289
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.3450396060943604,
+                  "slope": -4.1946952324908695,
+                  "spectral_log_rmse": 13.083416938781738
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0193527936935425,
+                  "slope": -3.8394785131353113,
+                  "spectral_log_rmse": 13.002079963684082
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 104.24558138847351
+      },
+      {
+        "seed": 2,
+        "params": 153813,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.16003505885601044,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.7160605669021607,
+              "slope_mean": -6.132803484751667,
+              "spectral_log_rmse_mean": 1.39390971660614,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.6237338781356812,
+                  "slope": -6.20044642319679,
+                  "spectral_log_rmse": 1.5904558897018433
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 2.401630401611328,
+                  "slope": -6.231897562532874,
+                  "spectral_log_rmse": 1.3128060102462769
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0725374221801758,
+                  "slope": -5.980710851100624,
+                  "spectral_log_rmse": 1.1603466272354126
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 2.046172857284546,
+                  "slope": -6.172220077671992,
+                  "spectral_log_rmse": 1.5492068529129028
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.4362282752990723,
+                  "slope": -6.078742509256058,
+                  "spectral_log_rmse": 1.3567332029342651
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.4288357198238373,
+              "unseen_high_k_relative_l2": 1.0358034372329712
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.230493700504303,
+              "slope_mean": -7.166968712640765,
+              "spectral_log_rmse_mean": 7.032050895690918,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1303722858428955,
+                  "slope": -7.156193277686327,
+                  "spectral_log_rmse": 7.02366828918457
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.5448353290557861,
+                  "slope": -7.158669397959414,
+                  "spectral_log_rmse": 7.026452541351318
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9307798743247986,
+                  "slope": -7.179089486277477,
+                  "spectral_log_rmse": 7.041019916534424
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.4930936098098755,
+                  "slope": -7.191063835749143,
+                  "spectral_log_rmse": 7.045312881469727
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0533874034881592,
+                  "slope": -7.149827565531464,
+                  "spectral_log_rmse": 7.023800849914551
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.5621273517608643,
+              "unseen_high_k_relative_l2": 1.0988661050796509
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.1129878759384155,
+              "slope_mean": -7.186253912187366,
+              "spectral_log_rmse_mean": 7.04372730255127,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0642704963684082,
+                  "slope": -7.190136542144205,
+                  "spectral_log_rmse": 7.047191619873047
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.3689711093902588,
+                  "slope": -7.186855890340111,
+                  "spectral_log_rmse": 7.043069839477539
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.874454915523529,
+                  "slope": -7.183221731846823,
+                  "spectral_log_rmse": 7.041938304901123
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2838642597198486,
+                  "slope": -7.185959468002292,
+                  "spectral_log_rmse": 7.044486999511719
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.973378598690033,
+                  "slope": -7.1850959286034035,
+                  "spectral_log_rmse": 7.04194974899292
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 107.0009777545929
+      }
+    ],
+    "fno_pf": [
+      {
+        "seed": 0,
+        "params": 6562241,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.14708204567432404,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 2,
+              "amplitude_ratio_mean": 1.8231826623280842,
+              "slope_mean": -3.638160819109874,
+              "spectral_log_rmse_mean": 2.826984167098999,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.6981732845306396,
+                  "slope": -3.6162620020500302,
+                  "spectral_log_rmse": 2.84004282951355
+                },
+                {
+                  "finite": false,
+                  "first_passage": 94
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.7789430618286133,
+                  "slope": -3.6351949617385366,
+                  "spectral_log_rmse": 2.778951406478882
+                },
+                {
+                  "finite": false,
+                  "first_passage": 298
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.992431640625,
+                  "slope": -3.6630254935410567,
+                  "spectral_log_rmse": 2.8619582653045654
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.3516240417957306,
+              "unseen_high_k_relative_l2": 0.8573874831199646
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 2,
+              "amplitude_ratio_mean": 1.7388057311375935,
+              "slope_mean": -3.806541231596743,
+              "spectral_log_rmse_mean": 2.6878014405568442,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.6433689594268799,
+                  "slope": -3.780981082791545,
+                  "spectral_log_rmse": 2.6231956481933594
+                },
+                {
+                  "finite": false,
+                  "first_passage": 155
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.675837755203247,
+                  "slope": -3.8268949854085403,
+                  "spectral_log_rmse": 2.802790880203247
+                },
+                {
+                  "finite": false,
+                  "first_passage": 151
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.8972104787826538,
+                  "slope": -3.8117476265901447,
+                  "spectral_log_rmse": 2.637417793273926
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.48488184809684753,
+              "unseen_high_k_relative_l2": 0.9568067789077759
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 1,
+              "amplitude_ratio_mean": 1.836024135351181,
+              "slope_mean": -3.8476047662987867,
+              "spectral_log_rmse_mean": 2.651930570602417,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.6048933267593384,
+                  "slope": -3.807181154156239,
+                  "spectral_log_rmse": 2.574249029159546
+                },
+                {
+                  "finite": false,
+                  "first_passage": 128
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.546837568283081,
+                  "slope": -3.9018130693573214,
+                  "spectral_log_rmse": 2.659757375717163
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 2.6995627880096436,
+                  "slope": -3.8287976120000136,
+                  "spectral_log_rmse": 2.705254077911377
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.4928028583526611,
+                  "slope": -3.852627229681574,
+                  "spectral_log_rmse": 2.668461799621582
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 91.47409749031067
+      },
+      {
+        "seed": 1,
+        "params": 6562241,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.14466755092144012,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.0100453615188598,
+              "slope_mean": -3.2651250340168865,
+              "spectral_log_rmse_mean": 1.4752447605133057,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0601643323898315,
+                  "slope": -3.2610198649449593,
+                  "spectral_log_rmse": 1.4805028438568115
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2014473676681519,
+                  "slope": -3.290041030006702,
+                  "spectral_log_rmse": 1.577992558479309
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7378296256065369,
+                  "slope": -3.278557998227266,
+                  "spectral_log_rmse": 1.476447343826294
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2892162799835205,
+                  "slope": -3.271297095436257,
+                  "spectral_log_rmse": 1.420444369316101
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7615692019462585,
+                  "slope": -3.2247091814692483,
+                  "spectral_log_rmse": 1.4208366870880127
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.35300686955451965,
+              "unseen_high_k_relative_l2": 0.8629916906356812
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 0.963069224357605,
+              "slope_mean": -3.4364850628757857,
+              "spectral_log_rmse_mean": 1.338940405845642,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.812468409538269,
+                  "slope": -3.4216832563471153,
+                  "spectral_log_rmse": 1.2896028757095337
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2374225854873657,
+                  "slope": -3.4532068730676913,
+                  "spectral_log_rmse": 1.3552453517913818
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7809513807296753,
+                  "slope": -3.402948527381693,
+                  "spectral_log_rmse": 1.3507294654846191
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0165690183639526,
+                  "slope": -3.44623755768245,
+                  "spectral_log_rmse": 1.3379368782043457
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9679347276687622,
+                  "slope": -3.4583490998999786,
+                  "spectral_log_rmse": 1.36118745803833
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.48517629504203796,
+              "unseen_high_k_relative_l2": 0.9581423997879028
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 0.9088711738586426,
+              "slope_mean": -3.465264648774214,
+              "spectral_log_rmse_mean": 1.3281461477279664,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.0736521482467651,
+                  "slope": -3.5217801807676268,
+                  "spectral_log_rmse": 1.3522553443908691
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.016977071762085,
+                  "slope": -3.4537693479341574,
+                  "spectral_log_rmse": 1.3449987173080444
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.6917361617088318,
+                  "slope": -3.4967426202678453,
+                  "spectral_log_rmse": 1.3637967109680176
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9770766496658325,
+                  "slope": -3.4536584742778245,
+                  "spectral_log_rmse": 1.3481024503707886
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.7849138379096985,
+                  "slope": -3.400372620623617,
+                  "spectral_log_rmse": 1.2315775156021118
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 81.17461061477661
+      },
+      {
+        "seed": 2,
+        "params": 6562241,
+        "resolutions": {
+          "64": {
+            "one_step": {
+              "relative_l2": 0.1490660160779953,
+              "unseen_high_k_relative_l2": null
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.1420498967170716,
+              "slope_mean": -3.3568825190352363,
+              "spectral_log_rmse_mean": 1.529346227645874,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1516211032867432,
+                  "slope": -3.2871319643838817,
+                  "spectral_log_rmse": 1.5293855667114258
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.3862301111221313,
+                  "slope": -3.353932414762017,
+                  "spectral_log_rmse": 1.4433597326278687
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9586974382400513,
+                  "slope": -3.4557300286353967,
+                  "spectral_log_rmse": 1.6038384437561035
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2633440494537354,
+                  "slope": -3.2977457878655385,
+                  "spectral_log_rmse": 1.5066637992858887
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9503567814826965,
+                  "slope": -3.389872399529348,
+                  "spectral_log_rmse": 1.5634835958480835
+                }
+              ]
+            }
+          },
+          "128": {
+            "one_step": {
+              "relative_l2": 0.3535817563533783,
+              "unseen_high_k_relative_l2": 0.8607369661331177
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.2131086707115173,
+              "slope_mean": -3.7162304945165117,
+              "spectral_log_rmse_mean": 1.3733564615249634,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.323186993598938,
+                  "slope": -3.6751095186656024,
+                  "spectral_log_rmse": 1.4290820360183716
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.3291648626327515,
+                  "slope": -3.666332038538418,
+                  "spectral_log_rmse": 1.365386724472046
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.8928578495979309,
+                  "slope": -3.7896470514262637,
+                  "spectral_log_rmse": 1.3863328695297241
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.3422898054122925,
+                  "slope": -3.724808331439083,
+                  "spectral_log_rmse": 1.3737696409225464
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1780438423156738,
+                  "slope": -3.725255532513191,
+                  "spectral_log_rmse": 1.312211036682129
+                }
+              ]
+            }
+          },
+          "256": {
+            "one_step": {
+              "relative_l2": 0.4859141409397125,
+              "unseen_high_k_relative_l2": 0.9580038189888
+            },
+            "rollout": {
+              "n_rollouts": 5,
+              "blowup_count": 0,
+              "amplitude_ratio_mean": 1.0841339945793151,
+              "slope_mean": -3.699055053988757,
+              "spectral_log_rmse_mean": 1.3375737428665162,
+              "per_initial_condition": [
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.1589245796203613,
+                  "slope": -3.741563739744499,
+                  "spectral_log_rmse": 1.3123353719711304
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2767425775527954,
+                  "slope": -3.6507504312223653,
+                  "spectral_log_rmse": 1.3348848819732666
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.9334360361099243,
+                  "slope": -3.640432890706393,
+                  "spectral_log_rmse": 1.3360589742660522
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 1.2091505527496338,
+                  "slope": -3.647288112246995,
+                  "spectral_log_rmse": 1.3362269401550293
+                },
+                {
+                  "finite": true,
+                  "first_passage": null,
+                  "amplitude_ratio": 0.8424162268638611,
+                  "slope": -3.8152400960235333,
+                  "spectral_log_rmse": 1.368362545967102
+                }
+              ]
+            }
+          }
+        },
+        "elapsed_seconds": 76.61570405960083
+      }
+    ]
+  }
+}

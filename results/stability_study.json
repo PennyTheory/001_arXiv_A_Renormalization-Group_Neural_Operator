@@ -1,0 +1,148 @@
+{
+  "plain_rgno": {
+    "params": 532929,
+    "onestep": 0.1172492727637291,
+    "amp_ratio": 0.7595611816077386,
+    "blowup": 0.0,
+    "specerr": 0.06391353607177734
+  },
+  "sweep_rgno": {
+    "params": 532930,
+    "onestep": 0.09382607787847519,
+    "amp_ratio": 10.366006682367479,
+    "blowup": 0.0,
+    "specerr": 0.8707806825637817
+  },
+  "sp_diag": {
+    "params": 4237,
+    "onestep": 0.27557072043418884,
+    "amp_ratio": 0.19368624189831712,
+    "blowup": 0.0,
+    "specerr": 2.02182674407959
+  },
+  "sp_contract": {
+    "params": 225458,
+    "onestep": 0.1962297409772873,
+    "amp_ratio": 0.26294075658732324,
+    "blowup": 0.0,
+    "specerr": 0.7112248301506042,
+    "pushforward_horizon": 3,
+    "epochs": 55,
+    "seed": 0
+  },
+  "hamiltonian": {
+    "params": 151753,
+    "onestep": 0.31726157665252686,
+    "amp_ratio": 0.15095014251344196,
+    "blowup": 0.0,
+    "specerr": 3.942104721069336
+  },
+  "matched_controls": {
+    "plain_rgno_K1": {
+      "params": 532929,
+      "onestep": 0.11540106683969498,
+      "amp_ratio": 0.9933300464605812,
+      "blowup": 0.0,
+      "specerr": 0.13976465463638305,
+      "pushforward_horizon": 1,
+      "epochs": 55,
+      "seed": 0
+    },
+    "plain_rgno_K3": {
+      "params": 532929,
+      "onestep": 0.1172492727637291,
+      "amp_ratio": 0.7595611816077386,
+      "blowup": 0.0,
+      "specerr": 0.06391353607177734,
+      "pushforward_horizon": 3,
+      "epochs": 55,
+      "seed": 0
+    },
+    "sweep_rgno_K2": {
+      "params": 532930,
+      "onestep": 0.09195836633443832,
+      "amp_ratio": Infinity,
+      "blowup": 1.0,
+      "specerr": null,
+      "pushforward_horizon": 2,
+      "epochs": 55,
+      "seed": 0
+    },
+    "sweep_rgno_K3": {
+      "params": 532930,
+      "onestep": 0.09382607787847519,
+      "amp_ratio": 10.366006682367479,
+      "blowup": 0.0,
+      "specerr": 0.8707806825637817,
+      "pushforward_horizon": 3,
+      "epochs": 55,
+      "seed": 0
+    },
+    "sweep_rgno_K4": {
+      "params": 532930,
+      "onestep": 0.09538285434246063,
+      "amp_ratio": 11.045365192017554,
+      "blowup": 0.0,
+      "specerr": 0.8386778354644775,
+      "pushforward_horizon": 4,
+      "epochs": 55,
+      "seed": 0
+    },
+    "sweep_rgno_K6": {
+      "params": 532930,
+      "onestep": 0.09908408671617508,
+      "amp_ratio": 10.583421042051516,
+      "blowup": 0.0,
+      "specerr": 0.7845561623573303,
+      "pushforward_horizon": 6,
+      "epochs": 55,
+      "seed": 0
+    }
+  },
+  "protocol": {
+    "split": {
+      "train_end": 480,
+      "validation": [
+        490,
+        560
+      ],
+      "test": [
+        570,
+        640
+      ],
+      "rollout_ic_from": 650
+    },
+    "rollout_steps": 1000,
+    "rollout_ics": [
+      [
+        0,
+        650
+      ],
+      [
+        1,
+        660
+      ],
+      [
+        2,
+        670
+      ],
+      [
+        3,
+        680
+      ],
+      [
+        4,
+        690
+      ]
+    ],
+    "training_seed": 0,
+    "epochs": 55,
+    "comparison": "all K controls differ only in pushforward horizon"
+  },
+  "advection_verification": {
+    "integer_shift_max_error": 0.0,
+    "period_N_identity_max_error": 0.0,
+    "linf_ratio": 0.777920213585814,
+    "linf_nonexpansive": true
+  }
+}

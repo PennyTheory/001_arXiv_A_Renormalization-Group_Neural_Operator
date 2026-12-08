@@ -1,0 +1,63 @@
+{
+  "checkpoint": "checkpoints/pilot_seed1_spinup.pt",
+  "checks": {
+    "all_values_finite": true,
+    "cfl_proxy": true,
+    "common_band_slope": true,
+    "forced_linear_order": true,
+    "high_tail_energy": true,
+    "relative_divergence": true,
+    "rfft_roundtrip": true
+  },
+  "common_band_slope": -1.5826509685326133,
+  "diagnostics": {
+    "cfl_proxy": 0.3753326854631342,
+    "componentwise_dealias_outside_energy_fraction": 0.0,
+    "finite": true,
+    "high_tail_energy_fraction": 0.006334317867275386,
+    "kinetic_energy": 3.427768361747667,
+    "relative_divergence_max": 2.932938198370712e-15,
+    "rfft_roundtrip_relative_max": 6.479599373700831e-16,
+    "velocity_abs_max": 7.302434976397256,
+    "velocity_rms": 1.5116808220758038
+  },
+  "dns_implementation_sha256": "ffe6bdfd0210d7914b709b2b203b6f9f399617639d02f0fffa15912fa4ee7b84",
+  "elapsed_seconds": 1351.0220296382904,
+  "finished_utc": "2026-07-17T08:31:55.660493+00:00",
+  "forced_linear_lawson_order_test": {
+    "errors": [
+      6.519001801541524e-06,
+      4.097095271382578e-07,
+      2.56425624067802e-08,
+      1.6032192795556455e-09
+    ],
+    "forcing": 0.7,
+    "lambda": -2.0,
+    "minimum_observed_order": 3.9919777280512547,
+    "nsteps": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "observed_orders": [
+      3.9919777280512547,
+      3.9979891010456132,
+      3.99949676658054
+    ],
+    "problem": "y'=lambda*y+F with exact solution"
+  },
+  "gpu": {
+    "cuda_version": "13.0",
+    "name": "NVIDIA GeForce RTX 4090",
+    "torch_version": "2.12.0+cu130",
+    "total_memory_bytes": 25756696576
+  },
+  "gpu_peak_allocated_bytes": 6099107840,
+  "gpu_peak_reserved_bytes": 6438256640,
+  "passed": true,
+  "protocol_sha256": "b89e6c2897295f390026d378c7f4ca99b99f64f6b26ecc4d1d9092431cbbd52f",
+  "spectrum_file": "results/pilot_spectrum.npz",
+  "started_utc": "2026-07-17T08:09:24.638487+00:00",
+  "study_id": "three_d_256_v1"
+}

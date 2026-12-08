@@ -1,0 +1,52 @@
+{
+  "note": "genuine quadratic invariants (enstrophy Z=1/2<w^2>, KE=sum_k E(k)) vs the max|omega| amplitude ratio, over 5 seeds x 12 ICs = 60 rollouts, 800 steps, 3x blow-up criterion (comment 2.6).",
+  "definitions": {
+    "enstrophy": "0.5 * mean(omega^2)",
+    "kinetic_energy": "sum_k E(k), E(k)=|w_hat|^2/(2 k^2)",
+    "amp": "final/initial max|omega| (blow-up indicator only)"
+  },
+  "port_hamiltonian": {
+    "n_rollouts": 60,
+    "blowup_count": 0,
+    "amp_ratio": {
+      "median": 0.7950352141458433,
+      "mean": 0.8067664869668343,
+      "std": 0.210715202334812,
+      "n": 60
+    },
+    "enstrophy_ratio": {
+      "median": 0.7350482406766935,
+      "mean": 0.7405848746860929,
+      "std": 0.14569493461859673,
+      "n": 60
+    },
+    "ke_ratio": {
+      "median": 1.153371134869492,
+      "mean": 1.1763482041245734,
+      "std": 0.18431358050986943,
+      "n": 60
+    }
+  },
+  "base_rgno": {
+    "n_rollouts": 60,
+    "blowup_count": 0,
+    "amp_ratio": {
+      "median": 0.7933561344568414,
+      "mean": 0.8323969041966737,
+      "std": 0.2008371588418419,
+      "n": 60
+    },
+    "enstrophy_ratio": {
+      "median": 1.01226103060288,
+      "mean": 1.0082144968014788,
+      "std": 0.13206724801939682,
+      "n": 60
+    },
+    "ke_ratio": {
+      "median": 0.8383563268607461,
+      "mean": 0.909084838328805,
+      "std": 0.3416553663874321,
+      "n": 60
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ph2d": {
+    "params": 8221,
+    "onestep": 0.132871612906456,
+    "amp_ratio": 0.8226820317387769,
+    "blowup": 0.0,
+    "specerr": 0.11880169361829758,
+    "dt": 0.44670844078063965
+  },
+  "ph3d": {
+    "params": 345625,
+    "onestep": 0.20565471053123474,
+    "amp_ratio": 0.026008530114299978,
+    "blowup": 0.0,
+    "specerr": 4.540207862854004,
+    "learned_internal_dt": 0.21510614454746246,
+    "ref_slope": -1.6575931955570329,
+    "protocol": {
+      "data": "turb3d_hermitian.npy",
+      "normalization": "trajectory 0 frames 0:40 only",
+      "training_trajectory": 0,
+      "test_trajectory": 1,
+      "test_ics": [
+        [
+          1,
+          20
+        ],
+        [
+          1,
+          70
+        ],
+        [
+          1,
+          120
+        ],
+        [
+          1,
+          170
+        ],
+        [
+          1,
+          220
+        ]
+      ],
+      "rollout_steps": 600,
+      "data_operator_step": 0.05,
+      "physical_horizon": 30.0,
+      "spectrum": "full three-component kinetic energy"
+    },
+    "spec_log_rmse_unit_invariant": 12.134792149852304
+  }
+}

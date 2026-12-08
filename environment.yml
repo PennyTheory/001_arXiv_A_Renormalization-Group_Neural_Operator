@@ -1,0 +1,14 @@
+name: rgno
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - scipy=1.17
+  - matplotlib=3.11
+  - pip
+  - pip:
+      # Install the CUDA build of PyTorch 2.12 matching your driver, e.g.
+      #   pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cu130
+      - torch==2.12.0
+      - neuraloperator==2.0.0

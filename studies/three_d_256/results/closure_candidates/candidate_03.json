@@ -1,0 +1,113 @@
+{
+  "calibration": {
+    "amplitude_ratio": 0.9413385882736502,
+    "amplitude_ratio_std": 0.06621120187579695,
+    "amplitude_ratio_values": [
+      1.0209284780775343,
+      0.8588239528120787,
+      0.9442633339313377
+    ],
+    "blowup_fraction": 0.0,
+    "clamp_activations": 0,
+    "denominator_clamp_activations": 0,
+    "elapsed_seconds": 916.8387203216553,
+    "initial_conditions": [
+      [
+        0,
+        30
+      ],
+      [
+        0,
+        90
+      ],
+      [
+        0,
+        140
+      ]
+    ],
+    "max_high_energy_to_setpoint_ratio": 0.4456525146961212,
+    "n_internal_substeps": 21600,
+    "nonfinite_count": 0,
+    "numerator_clamp_activations": 0,
+    "per_initial_condition": [
+      {
+        "completed_steps": 600,
+        "denominator_clamp_activations": 0,
+        "final_amplitude_ratio": 1.0209284780775343,
+        "finite": true,
+        "frame": 30,
+        "initial_abs_max": 4.569106578826904,
+        "max_high_energy_to_setpoint_ratio": 0.4456525146961212,
+        "maximum_abs_ratio": 1.0731614359299324,
+        "n_internal_substeps": 7200,
+        "normalized_log_error": 0.20715598864336088,
+        "numerator_clamp_activations": 0,
+        "rollout_slope": -2.6554162064093694,
+        "spectrum_samples": 11,
+        "trajectory": 0,
+        "unit_invariant_log_rmse": 0.891703287308583
+      },
+      {
+        "completed_steps": 600,
+        "denominator_clamp_activations": 0,
+        "final_amplitude_ratio": 0.8588239528120787,
+        "finite": true,
+        "frame": 90,
+        "initial_abs_max": 5.140811920166016,
+        "max_high_energy_to_setpoint_ratio": 0.40020835399627686,
+        "maximum_abs_ratio": 1.03257266629713,
+        "n_internal_substeps": 7200,
+        "normalized_log_error": 0.2229644534471247,
+        "numerator_clamp_activations": 0,
+        "rollout_slope": -2.639833432409723,
+        "spectrum_samples": 11,
+        "trajectory": 0,
+        "unit_invariant_log_rmse": 0.9597508495593016
+      },
+      {
+        "completed_steps": 600,
+        "denominator_clamp_activations": 0,
+        "final_amplitude_ratio": 0.9442633339313377,
+        "finite": true,
+        "frame": 140,
+        "initial_abs_max": 4.773653030395508,
+        "max_high_energy_to_setpoint_ratio": 0.4405520260334015,
+        "maximum_abs_ratio": 1.1127845797994143,
+        "n_internal_substeps": 7200,
+        "normalized_log_error": 0.20252013650341366,
+        "numerator_clamp_activations": 0,
+        "rollout_slope": -2.630588428702657,
+        "spectrum_samples": 11,
+        "trajectory": 0,
+        "unit_invariant_log_rmse": 0.871748254293418
+      }
+    ],
+    "rollout_slope": -2.6419460225072497,
+    "rollout_slope_std": 0.010245386413848553,
+    "rollout_slope_values": [
+      -2.6554162064093694,
+      -2.639833432409723,
+      -2.630588428702657
+    ],
+    "spectral_error": 0.2108801928646331,
+    "spectral_error_std": 0.008751944417672143,
+    "spectral_error_values": [
+      0.20715598864336088,
+      0.2229644534471247,
+      0.20252013650341366
+    ],
+    "unit_invariant_log_rmse": 0.9077341303871008,
+    "unit_invariant_log_rmse_std": 0.03767275886489492,
+    "unit_invariant_log_rmse_values": [
+      0.891703287308583,
+      0.9597508495593016,
+      0.871748254293418
+    ]
+  },
+  "candidate_index": 3,
+  "closure_implementation_sha256": "86db993c8cf631c8497710dfdc8a61001b4f25f3689a93dfcc7d31df53680ec4",
+  "evaluated_on": "calibration trajectory 0 only",
+  "nu0": 0.040295747502234636,
+  "nu0_scale": 0.25,
+  "protocol_sha256": "b89e6c2897295f390026d378c7f4ca99b99f64f6b26ecc4d1d9092431cbbd52f"
+}

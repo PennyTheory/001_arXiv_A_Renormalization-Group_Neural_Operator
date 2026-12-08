@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# Full DNS arrays are regenerated locally (9.7 GB + 60.4 GB); never commit them.
+results/data/
+studies/three_d_256/data/turb3d_256_velocity.npy
+studies/three_d_256/checkpoints/
+studies/three_d_256/logs/
+studies/three_d_256/figures/
+figures/output/
+*.tmp
+studies/three_d_256/results_published/
+studies/three_d_256/data_published/

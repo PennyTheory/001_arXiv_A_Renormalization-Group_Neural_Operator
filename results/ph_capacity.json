@@ -1,0 +1,338 @@
+[
+  {
+    "n_phi": 4,
+    "params": 8201,
+    "onestep_mean": 0.13285286128520965,
+    "onestep_std": 1.230947758439981e-07,
+    "blowup": 0,
+    "nroll": 60,
+    "per_seed_failures": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "seed_metrics": [
+      {
+        "latent_step": 0.45220524072647095,
+        "substep": 0.07536754012107849,
+        "d_min": 0.0009871234651654959,
+        "forcing_rms": 0.02285953052341938,
+        "continuous_absorbing_radius_rms": 23.15772173401518,
+        "step_doubling_rel_max": 0.0002768574340734631,
+        "step_doubling_rel_mean": 0.0002041271945927292,
+        "seed": 0,
+        "onestep": 0.13285300135612488,
+        "failures": 0,
+        "realized_max_rms": 0.9835193157196045
+      },
+      {
+        "latent_step": 0.4522559344768524,
+        "substep": 0.0753759890794754,
+        "d_min": 0.0009884471073746681,
+        "forcing_rms": 0.02285802736878395,
+        "continuous_absorbing_radius_rms": 23.12519020819966,
+        "step_doubling_rel_max": 0.00027685490204021335,
+        "step_doubling_rel_mean": 0.00020412102458067238,
+        "seed": 1,
+        "onestep": 0.13285274803638458,
+        "failures": 0,
+        "realized_max_rms": 0.9835129380226135
+      },
+      {
+        "latent_step": 0.4522436559200287,
+        "substep": 0.07537394265333812,
+        "d_min": 0.0009869865607470274,
+        "forcing_rms": 0.022856496274471283,
+        "continuous_absorbing_radius_rms": 23.15785967457523,
+        "step_doubling_rel_max": 0.00027684844098985195,
+        "step_doubling_rel_mean": 0.00020411558216437697,
+        "seed": 2,
+        "onestep": 0.13285280764102936,
+        "failures": 0,
+        "realized_max_rms": 0.9835326075553894
+      },
+      {
+        "latent_step": 0.45218557119369507,
+        "substep": 0.07536426186561584,
+        "d_min": 0.000993393245153129,
+        "forcing_rms": 0.022861285135149956,
+        "continuous_absorbing_radius_rms": 23.013328555124154,
+        "step_doubling_rel_max": 0.0002767901460174471,
+        "step_doubling_rel_mean": 0.00020407776658733687,
+        "seed": 3,
+        "onestep": 0.13285301625728607,
+        "failures": 0,
+        "realized_max_rms": 0.9834903478622437
+      },
+      {
+        "latent_step": 0.4522427022457123,
+        "substep": 0.07537378370761871,
+        "d_min": 0.0009923449251800776,
+        "forcing_rms": 0.022863855585455894,
+        "continuous_absorbing_radius_rms": 23.040230272056732,
+        "step_doubling_rel_max": 0.0002768685226328671,
+        "step_doubling_rel_mean": 0.00020413572686569145,
+        "seed": 4,
+        "onestep": 0.1328527331352234,
+        "failures": 0,
+        "realized_max_rms": 1.0213371515274048
+      }
+    ],
+    "amp_med": 0.7950352141458433,
+    "specerr_mean": 0.11898839970429738
+  },
+  {
+    "n_phi": 8,
+    "params": 8209,
+    "onestep_mean": 0.13286495506763457,
+    "onestep_std": 9.156639275394211e-08,
+    "blowup": 0,
+    "nroll": 60,
+    "per_seed_failures": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "seed_metrics": [
+      {
+        "latent_step": 0.4486275911331177,
+        "substep": 0.07477126518885295,
+        "d_min": 0.001041096867993474,
+        "forcing_rms": 0.02316872589290142,
+        "continuous_absorbing_radius_rms": 22.254150026937406,
+        "step_doubling_rel_max": 0.0002774549357127398,
+        "step_doubling_rel_mean": 0.0002043740920877705,
+        "seed": 0,
+        "onestep": 0.1328650563955307,
+        "failures": 0,
+        "realized_max_rms": 1.0152812004089355
+      },
+      {
+        "latent_step": 0.44866856932640076,
+        "substep": 0.07477809488773346,
+        "d_min": 0.0010441052727401257,
+        "forcing_rms": 0.023168085142970085,
+        "continuous_absorbing_radius_rms": 22.189414944882234,
+        "step_doubling_rel_max": 0.00027745208353735507,
+        "step_doubling_rel_mean": 0.000204374548047781,
+        "seed": 1,
+        "onestep": 0.1328648179769516,
+        "failures": 0,
+        "realized_max_rms": 1.0154972076416016
+      },
+      {
+        "latent_step": 0.4486156404018402,
+        "substep": 0.0747692734003067,
+        "d_min": 0.0010459832847118378,
+        "forcing_rms": 0.02317047491669655,
+        "continuous_absorbing_radius_rms": 22.15185964762322,
+        "step_doubling_rel_max": 0.0002774301392491907,
+        "step_doubling_rel_mean": 0.0002043507508157442,
+        "seed": 2,
+        "onestep": 0.13286499679088593,
+        "failures": 0,
+        "realized_max_rms": 1.015798807144165
+      },
+      {
+        "latent_step": 0.448625385761261,
+        "substep": 0.07477089762687683,
+        "d_min": 0.0010402402840554714,
+        "forcing_rms": 0.023168498650193214,
+        "continuous_absorbing_radius_rms": 22.27225671348615,
+        "step_doubling_rel_max": 0.0002773808082565665,
+        "step_doubling_rel_mean": 0.00020432362604575852,
+        "seed": 3,
+        "onestep": 0.1328650265932083,
+        "failures": 0,
+        "realized_max_rms": 1.0145134925842285
+      },
+      {
+        "latent_step": 0.44864654541015625,
+        "substep": 0.07477442423502605,
+        "d_min": 0.0010432738345116377,
+        "forcing_rms": 0.023174192756414413,
+        "continuous_absorbing_radius_rms": 22.21295309995231,
+        "step_doubling_rel_max": 0.00027745330589823425,
+        "step_doubling_rel_mean": 0.0002043804076189796,
+        "seed": 4,
+        "onestep": 0.13286487758159637,
+        "failures": 0,
+        "realized_max_rms": 1.0158731937408447
+      }
+    ],
+    "amp_med": 0.8080842898039957,
+    "specerr_mean": 0.11957938720782597
+  },
+  {
+    "n_phi": 16,
+    "params": 8225,
+    "onestep_mean": 0.1328730285167694,
+    "onestep_std": 1.0409503696306336e-07,
+    "blowup": 0,
+    "nroll": 60,
+    "per_seed_failures": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "seed_metrics": [
+      {
+        "latent_step": 0.44507232308387756,
+        "substep": 0.0741787205139796,
+        "d_min": 0.0011642908211797476,
+        "forcing_rms": 0.023475967347621918,
+        "continuous_absorbing_radius_rms": 20.16331909568289,
+        "step_doubling_rel_max": 0.00027761526871472597,
+        "step_doubling_rel_mean": 0.00020446372703493884,
+        "seed": 0,
+        "onestep": 0.13287313282489777,
+        "failures": 0,
+        "realized_max_rms": 1.0453262329101562
+      },
+      {
+        "latent_step": 0.4451419711112976,
+        "substep": 0.0741903285185496,
+        "d_min": 0.0011501096887513995,
+        "forcing_rms": 0.023471783846616745,
+        "continuous_absorbing_radius_rms": 20.40830024838636,
+        "step_doubling_rel_max": 0.00027760249213315547,
+        "step_doubling_rel_mean": 0.00020446124350807318,
+        "seed": 1,
+        "onestep": 0.1328728348016739,
+        "failures": 0,
+        "realized_max_rms": 1.04600989818573
+      },
+      {
+        "latent_step": 0.4450690448284149,
+        "substep": 0.07417817413806915,
+        "d_min": 0.0011528374161571264,
+        "forcing_rms": 0.023475399240851402,
+        "continuous_absorbing_radius_rms": 20.36314827385149,
+        "step_doubling_rel_max": 0.00027758500073105097,
+        "step_doubling_rel_mean": 0.00020444901504864296,
+        "seed": 2,
+        "onestep": 0.132873073220253,
+        "failures": 0,
+        "realized_max_rms": 1.0459474325180054
+      },
+      {
+        "latent_step": 0.44508522748947144,
+        "substep": 0.07418087124824524,
+        "d_min": 0.0011503547430038452,
+        "forcing_rms": 0.02347279153764248,
+        "continuous_absorbing_radius_rms": 20.404828754258475,
+        "step_doubling_rel_max": 0.00027752318419516087,
+        "step_doubling_rel_mean": 0.0002043934267324706,
+        "seed": 3,
+        "onestep": 0.13287308812141418,
+        "failures": 0,
+        "realized_max_rms": 1.0459108352661133
+      },
+      {
+        "latent_step": 0.44508248567581177,
+        "substep": 0.07418041427930196,
+        "d_min": 0.0011506895534694195,
+        "forcing_rms": 0.023480772972106934,
+        "continuous_absorbing_radius_rms": 20.40582788060477,
+        "step_doubling_rel_max": 0.00027761521050706506,
+        "step_doubling_rel_mean": 0.00020446582251073173,
+        "seed": 4,
+        "onestep": 0.13287301361560822,
+        "failures": 0,
+        "realized_max_rms": 1.0464282035827637
+      }
+    ],
+    "amp_med": 0.8242910406993822,
+    "specerr_mean": 0.12399151126543681
+  },
+  {
+    "n_phi": 32,
+    "params": 8257,
+    "onestep_mean": 0.13289524614810944,
+    "onestep_std": 1.8347196545149548e-07,
+    "blowup": 0,
+    "nroll": 60,
+    "per_seed_failures": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "seed_metrics": [
+      {
+        "latent_step": 0.4362757205963135,
+        "substep": 0.07271262009938557,
+        "d_min": 0.0014068441232666373,
+        "forcing_rms": 0.024190150201320648,
+        "continuous_absorbing_radius_rms": 17.19462007287066,
+        "step_doubling_rel_max": 0.0002771454455796629,
+        "step_doubling_rel_mean": 0.00020409820232695589,
+        "seed": 0,
+        "onestep": 0.13289539515972137,
+        "failures": 0,
+        "realized_max_rms": 1.0073152780532837
+      },
+      {
+        "latent_step": 0.4363998472690582,
+        "substep": 0.07273330787817638,
+        "d_min": 0.0014057833468541503,
+        "forcing_rms": 0.024180693551898003,
+        "continuous_absorbing_radius_rms": 17.200867833588546,
+        "step_doubling_rel_max": 0.0002771415456663817,
+        "step_doubling_rel_mean": 0.0002040935845191901,
+        "seed": 1,
+        "onestep": 0.13289488852024078,
+        "failures": 0,
+        "realized_max_rms": 1.0072439908981323
+      },
+      {
+        "latent_step": 0.43629440665245056,
+        "substep": 0.07271573444207509,
+        "d_min": 0.0014031045138835907,
+        "forcing_rms": 0.02418607659637928,
+        "continuous_absorbing_radius_rms": 17.237544571384575,
+        "step_doubling_rel_max": 0.0002771078725345433,
+        "step_doubling_rel_mean": 0.000204074143160445,
+        "seed": 2,
+        "onestep": 0.13289529085159302,
+        "failures": 0,
+        "realized_max_rms": 1.0072352886199951
+      },
+      {
+        "latent_step": 0.43628114461898804,
+        "substep": 0.07271352410316467,
+        "d_min": 0.0014032651670277119,
+        "forcing_rms": 0.02418726310133934,
+        "continuous_absorbing_radius_rms": 17.23641665856421,
+        "step_doubling_rel_max": 0.00027707440312951803,
+        "step_doubling_rel_mean": 0.00020404812918665508,
+        "seed": 3,
+        "onestep": 0.132895365357399,
+        "failures": 0,
+        "realized_max_rms": 1.0074748992919922
+      },
+      {
+        "latent_step": 0.4362718462944031,
+        "substep": 0.07271197438240051,
+        "d_min": 0.0014052004553377628,
+        "forcing_rms": 0.02419540286064148,
+        "continuous_absorbing_radius_rms": 17.218470694863047,
+        "step_doubling_rel_max": 0.00027714730822481215,
+        "step_doubling_rel_mean": 0.00020409144538765153,
+        "seed": 4,
+        "onestep": 0.13289529085159302,
+        "failures": 0,
+        "realized_max_rms": 1.0078275203704834
+      }
+    ],
+    "amp_med": 0.7169577090326322,
+    "specerr_mean": 0.11694447522362074
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "ref_slope": -1.6575931955570329,
+  "protocol": {
+    "data": "turb3d_hermitian.npy",
+    "normalization": "trajectory 0 frames 0:40 only",
+    "training_trajectory": 0,
+    "test_trajectory": 1,
+    "one_step_test_frames": [
+      0,
+      59
+    ],
+    "rollout_steps": 600,
+    "operator_step": 0.05,
+    "spectrum": "full three-component kinetic energy",
+    "blowup": "first non-finite value or amplitude >=3x initial"
+  },
+  "rgno": {
+    "params": 307843,
+    "onestep": 0.32286056876182556,
+    "blowup": 0.0,
+    "amp_ratio": 0.5888758339037349,
+    "specerr": 0.49358826875686646,
+    "rollout_slope": -1.6616748384942415,
+    "first_passage_steps": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "fno": {
+    "params": 31854787,
+    "onestep": 0.2577593922615051,
+    "blowup": 0.0,
+    "amp_ratio": 1.3072975603621997,
+    "specerr": 0.2546893060207367,
+    "rollout_slope": -1.681866915467109,
+    "first_passage_steps": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

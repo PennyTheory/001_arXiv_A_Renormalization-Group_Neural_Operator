@@ -1,0 +1,83 @@
+{
+  "criterion": "max|omega| non-finite or >= 3x initial at any step",
+  "n_seed": 5,
+  "n_ic": 12,
+  "cluster_rule_of_three_5seeds": 0.4507197283469412,
+  "models": {
+    "rgno": {
+      "blowup_count": 0,
+      "n_rollouts": 60,
+      "blowup_rate": 0.0,
+      "per_seed_failures": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seeds_with_any_failure": 0,
+      "iid_binomial_upper95": 0.04870291331009746,
+      "cluster_bootstrap_upper95": 0.0
+    },
+    "rgno_untied": {
+      "blowup_count": 15,
+      "n_rollouts": 60,
+      "blowup_rate": 0.25,
+      "per_seed_failures": [
+        12,
+        3,
+        0,
+        0,
+        0
+      ],
+      "seeds_with_any_failure": 2,
+      "iid_binomial_upper95": null,
+      "cluster_bootstrap_upper95": 0.6
+    },
+    "fno": {
+      "blowup_count": 46,
+      "n_rollouts": 60,
+      "blowup_rate": 0.7666666666666667,
+      "per_seed_failures": [
+        12,
+        8,
+        3,
+        12,
+        11
+      ],
+      "seeds_with_any_failure": 5,
+      "iid_binomial_upper95": null,
+      "cluster_bootstrap_upper95": 0.9666666666666667
+    },
+    "fno_diss": {
+      "blowup_count": 51,
+      "n_rollouts": 60,
+      "blowup_rate": 0.85,
+      "per_seed_failures": [
+        12,
+        12,
+        3,
+        12,
+        12
+      ],
+      "seeds_with_any_failure": 5,
+      "iid_binomial_upper95": null,
+      "cluster_bootstrap_upper95": 1.0
+    },
+    "unet": {
+      "blowup_count": 55,
+      "n_rollouts": 60,
+      "blowup_rate": 0.9166666666666666,
+      "per_seed_failures": [
+        12,
+        12,
+        7,
+        12,
+        12
+      ],
+      "seeds_with_any_failure": 5,
+      "iid_binomial_upper95": null,
+      "cluster_bootstrap_upper95": 1.0
+    }
+  }
+}

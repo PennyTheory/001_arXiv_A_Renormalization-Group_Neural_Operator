@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "scale": 4.467370510101318,
+    "train_block": [
+      0,
+      300
+    ],
+    "ic_from": 400,
+    "roll": 500,
+    "blowup_factor": 3.0,
+    "note": "leakage-free: med-only norm, contiguous blocks, tail ICs, per-step first-passage blow-up"
+  },
+  "rgno": {
+    "lo": {
+      "blowup": 0.0,
+      "specerr": 0.23212022185325623,
+      "n_ic": 5
+    },
+    "med": {
+      "blowup": 0.0,
+      "specerr": 0.13812962770462037,
+      "n_ic": 5
+    },
+    "hi": {
+      "blowup": 0.0,
+      "specerr": 0.14872201681137084,
+      "n_ic": 5
+    }
+  },
+  "fno": {
+    "lo": {
+      "blowup": 0.8,
+      "specerr": 0.3770291209220886,
+      "n_ic": 5
+    },
+    "med": {
+      "blowup": 1.0,
+      "specerr": NaN,
+      "n_ic": 5
+    },
+    "hi": {
+      "blowup": 1.0,
+      "specerr": NaN,
+      "n_ic": 5
+    }
+  },
+  "dissipation_knee": {
+    "definition": "first k>=16 where trajectory/time-averaged k^3 E(k) falls below 20% of its median over k=8..15; 60 fields per setting",
+    "settings": {
+      "lo": {
+        "k_d": 27,
+        "inertial_decades_from_kf4": 0.829303772831025,
+        "compensated_plateau_k8_15": 1.548108400719924
+      },
+      "med": {
+        "k_d": 44,
+        "inertial_decades_from_kf4": 1.041392685158225,
+        "compensated_plateau_k8_15": 1.76322999779776
+      },
+      "hi": {
+        "k_d": 87,
+        "inertial_decades_from_kf4": 1.3374592612906562,
+        "compensated_plateau_k8_15": 1.986457546554412
+      }
+    }
+  }
+}

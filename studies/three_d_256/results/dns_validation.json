@@ -1,0 +1,83 @@
+{
+  "checks": {
+    "all_frames_finite": true,
+    "dtype_float32": true,
+    "nbytes": true,
+    "sha256_matches_generation": true,
+    "shape": true,
+    "spot_relative_divergence": true,
+    "spot_rfft_roundtrip": true
+  },
+  "completed_utc": "2026-07-17T09:28:13.296471+00:00",
+  "dtype": "float32",
+  "elapsed_seconds": 88.32036685943604,
+  "nbytes": 60397977600,
+  "nonfinite_frames": [],
+  "observed_abs_max": 9.478381156921387,
+  "passed": true,
+  "protocol_sha256": "b89e6c2897295f390026d378c7f4ca99b99f64f6b26ecc4d1d9092431cbbd52f",
+  "sha256": "e518d0384a2d632debea8dd172c753926f98225b1a1798ab92bef2d400b621aa",
+  "shape": [
+    2,
+    150,
+    3,
+    256,
+    256,
+    256
+  ],
+  "spot_diagnostics": [
+    {
+      "cfl_proxy": 0.4341942585590321,
+      "componentwise_dealias_outside_energy_fraction": 4.4518552694254795e-16,
+      "finite": true,
+      "frame": 0,
+      "high_tail_energy_fraction": 0.006343727185250319,
+      "kinetic_energy": 3.4294625287249554,
+      "relative_divergence_max": 9.391415631913071e-09,
+      "rfft_roundtrip_relative_max": 2.1286347827759256e-16,
+      "trajectory": 0,
+      "velocity_abs_max": 7.726661682128906,
+      "velocity_rms": 1.5120543483894033
+    },
+    {
+      "cfl_proxy": 0.39693237464392955,
+      "componentwise_dealias_outside_energy_fraction": 4.472645173434266e-16,
+      "finite": true,
+      "frame": 149,
+      "high_tail_energy_fraction": 0.005454145778178547,
+      "kinetic_energy": 3.497985899824955,
+      "relative_divergence_max": 1.063080758856423e-08,
+      "rfft_roundtrip_relative_max": 1.6076185886502204e-16,
+      "trajectory": 0,
+      "velocity_abs_max": 8.016016960144043,
+      "velocity_rms": 1.52708565571264
+    },
+    {
+      "cfl_proxy": 0.3838276130683548,
+      "componentwise_dealias_outside_energy_fraction": 4.470970980987322e-16,
+      "finite": true,
+      "frame": 0,
+      "high_tail_energy_fraction": 0.0067071485149034025,
+      "kinetic_energy": 3.4139724534760076,
+      "relative_divergence_max": 8.12507692219999e-09,
+      "rfft_roundtrip_relative_max": 2.3245493566353123e-16,
+      "trajectory": 1,
+      "velocity_abs_max": 7.9112801551818865,
+      "velocity_rms": 1.5086356868544082
+    },
+    {
+      "cfl_proxy": 0.39127601632052367,
+      "componentwise_dealias_outside_energy_fraction": 4.477793924947765e-16,
+      "finite": true,
+      "frame": 149,
+      "high_tail_energy_fraction": 0.005767929531559295,
+      "kinetic_energy": 3.382731574227325,
+      "relative_divergence_max": 1.0330457209010752e-08,
+      "rfft_roundtrip_relative_max": 2.350444307793303e-16,
+      "trajectory": 1,
+      "velocity_abs_max": 6.97357225418091,
+      "velocity_rms": 1.501717144744048
+    }
+  ],
+  "study_id": "three_d_256_v1"
+}

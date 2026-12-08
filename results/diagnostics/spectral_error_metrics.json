@@ -1,0 +1,57 @@
+{
+  "note": "unit-invariant spectral-error metrics vs the manuscript's unit-dependent normalized value; band k in [6,27] (comment 2.7). rmse_logratio^2 ~ offset^2 + shape^2; offset is a pure units/normalization mismatch, shape is the genuine spectral error.",
+  "models": {
+    "rgno": {
+      "n_survivors": 60,
+      "band": [
+        6,
+        27
+      ],
+      "rmse_logratio": 0.8244538307189941,
+      "mean_abs_logratio": 0.7713243365287781,
+      "offset_logratio": 0.7702076435089111,
+      "shape_std_logratio": 0.2941162586212158,
+      "geometric_mean_ratio": 2.1602147617915555,
+      "old_normalized_value": 0.10715077817440033
+    },
+    "fno": {
+      "n_survivors": 14,
+      "band": [
+        6,
+        27
+      ],
+      "rmse_logratio": 2.337968587875366,
+      "mean_abs_logratio": 2.3109376430511475,
+      "offset_logratio": 2.3109376430511475,
+      "shape_std_logratio": 0.35449159145355225,
+      "geometric_mean_ratio": 10.083875299258724,
+      "old_normalized_value": 0.30385592579841614
+    },
+    "fno_diss": {
+      "n_survivors": 9,
+      "band": [
+        6,
+        27
+      ],
+      "rmse_logratio": 2.3363513946533203,
+      "mean_abs_logratio": 2.266551971435547,
+      "offset_logratio": 2.266551971435547,
+      "shape_std_logratio": 0.5668156743049622,
+      "geometric_mean_ratio": 9.646083436223297,
+      "old_normalized_value": 0.30364570021629333
+    },
+    "unet": {
+      "n_survivors": 5,
+      "band": [
+        6,
+        27
+      ],
+      "rmse_logratio": 1.4142355918884277,
+      "mean_abs_logratio": 1.3699151277542114,
+      "offset_logratio": 1.3699151277542114,
+      "shape_std_logratio": 0.3512759804725647,
+      "geometric_mean_ratio": 3.9350167075923337,
+      "old_normalized_value": 0.18380223214626312
+    }
+  }
+}

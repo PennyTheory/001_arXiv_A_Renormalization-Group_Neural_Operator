@@ -1,0 +1,88 @@
+{
+  "study_id": "three_d_256_v1",
+  "locked_utc": "2026-07-17T00:00:00Z",
+  "status": "preregistered_before_pilot",
+  "isolation_rule": "Do not modify or cite authoritative manuscript, 48^3, or 128^3 artifacts until this study is complete and evaluated.",
+  "dns": {
+    "N": 256,
+    "dtype": "float64/complex128 evolution; float32 saved velocity",
+    "nu": 0.0016,
+    "forcing": {
+      "kf": 2.0,
+      "dkf": 0.8,
+      "amplitude": 1.0,
+      "forcing_seed": 7,
+      "note": "Same shell, amplitude, and generator protocol as 128^3; not mode-by-mode matched across grid sizes."
+    },
+    "timestep": 0.00075,
+    "spinup_steps": 8000,
+    "snapshot_stride": 30,
+    "saved_frames_per_trajectory": 150,
+    "trajectory_seeds": [1, 2],
+    "domain_length": 6.283185307179586,
+    "dealiasing": "componentwise 2/3 rule, |k_i| <= N/3",
+    "integrator": "four-stage Lawson integrating-factor RK4",
+    "checkpoint_spinup_interval": 2000,
+    "checkpoint_snapshot_interval": 25
+  },
+  "pilot": {
+    "trajectory_seed": 1,
+    "evaluation_point": "after 8000 spinup steps",
+    "acceptance": {
+      "all_values_finite": true,
+      "common_band": [4, 29],
+      "target_slope": -1.6666666666666667,
+      "maximum_absolute_slope_error": 0.3,
+      "maximum_relative_divergence": 5e-6,
+      "maximum_rfft_roundtrip_residual": 5e-6,
+      "high_tail_start_shell": 64,
+      "maximum_high_tail_energy_fraction": 0.05,
+      "maximum_cfl_proxy": 0.5,
+      "minimum_forced_linear_observed_order": 3.8
+    },
+    "failure_rule": "Stop before full generation, retain the failed evidence, diagnose, and preregister a new protocol version before changing parameters."
+  },
+  "spectral_diagnostics": {
+    "common_fit_shells_inclusive": [4, 29],
+    "extended_fit_shells_inclusive": [[4, 42], [4, 63], [8, 63]],
+    "high_tail_start_shell": 64,
+    "spectrum_definition": "three-component isotropic kinetic-energy shell sum with rFFT conjugate multiplicities",
+    "reference_frame_stride": 12
+  },
+  "closure": {
+    "model": "PortHamiltonianRGNO3dEddy",
+    "kc": 85.0,
+    "nsub": 12,
+    "operator_timestep": 0.0225,
+    "rollout_steps": 600,
+    "physical_horizon": 13.5,
+    "calibration_initial_conditions": [[0, 30], [0, 90], [0, 140]],
+    "test_initial_conditions": [[1, 20], [1, 120]],
+    "nu0_scale_candidates": [1.0, 0.6, 0.4, 0.25, 0.12, 0.05, 0.03, 0.012, 0.006, 0.003, 0.0015, 0.001, 0.0007, 0.0005, 0.0003],
+    "selection_rule": "Among calibration candidates with zero non-finite rollouts, zero blow-up fraction, zero numerator/denominator safeguard activations, and finite spectral error, minimize absolute common-band slope error; break exact ties by calibration normalized log-error.",
+    "test_separation_rule": "Do not evaluate any candidate on trajectory 1 before calibration selection; evaluate only the selected candidate on the two locked test initial conditions.",
+    "spectrum_sampling": {
+      "start_after_step": 300,
+      "stride": 25
+    }
+  },
+  "required_outputs": [
+    "pilot result and spectrum",
+    "pilot/final Fourier checkpoints",
+    "full memmapped DNS velocity file",
+    "streaming spectra and per-frame metrics",
+    "progress metadata",
+    "SHA-256 of the full DNS file",
+    "shape/dtype/size and finiteness validation",
+    "divergence and rFFT roundtrip diagnostics",
+    "per-trajectory reference spectra and common/extended slopes",
+    "high-tail energy fractions and CFL proxies",
+    "all calibration candidate results",
+    "locked-rule selected nu0",
+    "selected-candidate held-out test results",
+    "amplitude ratios, log errors, slopes, non-finite counts and safeguard diagnostics",
+    "runtime and GPU peak memory",
+    "final evidence summary and manuscript-integration judgment"
+  ]
+}
+

@@ -1,0 +1,94 @@
+{
+  "completed_utc": "2026-07-17T09:24:53.757105+00:00",
+  "data_dtype": "float32",
+  "data_file": "data/turb3d_256_velocity.npy",
+  "data_nbytes": 60397977600,
+  "data_sha256": "e518d0384a2d632debea8dd172c753926f98225b1a1798ab92bef2d400b621aa",
+  "data_shape": [
+    2,
+    150,
+    3,
+    256,
+    256,
+    256
+  ],
+  "dns_implementation_sha256": "ffe6bdfd0210d7914b709b2b203b6f9f399617639d02f0fffa15912fa4ee7b84",
+  "elapsed_seconds_this_invocation": 2999.3087787628174,
+  "gpu": {
+    "cuda_version": "13.0",
+    "name": "NVIDIA GeForce RTX 4090",
+    "torch_version": "2.12.0+cu130",
+    "total_memory_bytes": 25756696576
+  },
+  "gpu_peak_allocated_bytes": 6613765632,
+  "gpu_peak_reserved_bytes": 7254048768,
+  "metric_names": [
+    "mean",
+    "mean_square",
+    "abs_max",
+    "velocity_rms",
+    "kinetic_energy",
+    "model_rfft_energy",
+    "high_tail_energy_fraction",
+    "cfl_proxy"
+  ],
+  "normalization_scale_first_20_frames_trajectory_0": 1.514199846780054,
+  "protocol_sha256": "b89e6c2897295f390026d378c7f4ca99b99f64f6b26ecc4d1d9092431cbbd52f",
+  "references": [
+    {
+      "frame_indices": [
+        0,
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108,
+        120,
+        132,
+        144
+      ],
+      "maximum_cfl_proxy": 0.47528064250946045,
+      "maximum_high_tail_energy_fraction": 0.006601755041629076,
+      "seed": 1,
+      "slopes": {
+        "k4_to_29": -1.572110567671537,
+        "k4_to_42": -1.7558940627885344,
+        "k4_to_63": -2.0389033016869362,
+        "k8_to_63": -2.224810805730725
+      },
+      "trajectory": 0
+    },
+    {
+      "frame_indices": [
+        0,
+        12,
+        24,
+        36,
+        48,
+        60,
+        72,
+        84,
+        96,
+        108,
+        120,
+        132,
+        144
+      ],
+      "maximum_cfl_proxy": 0.4909325838088989,
+      "maximum_high_tail_energy_fraction": 0.006707150023430586,
+      "seed": 2,
+      "slopes": {
+        "k4_to_29": -1.5752641164489183,
+        "k4_to_42": -1.7582586537984202,
+        "k4_to_63": -2.040339840079461,
+        "k8_to_63": -2.2255690918066917
+      },
+      "trajectory": 1
+    }
+  ],
+  "study_id": "three_d_256_v1"
+}
